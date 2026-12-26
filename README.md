@@ -2,7 +2,7 @@
 
 The official multi-page marketing site for **Veda**, a premium, private streaming app for movies, series, live TV and your personal library — on Android, Android TV, the web and desktop.
 
-Built with **Next.js 16 (App Router)**, **React 19**, **TypeScript**, **Framer Motion**, **lucide-react**, **react-icons** and hand-written CSS (no UI framework, no external images or CDNs). Every poster, device mockup and illustration is original SVG/CSS artwork drawn in code, with the Veda coral light-ribbon emblem as the single local PNG icon.
+Built with **Next.js 16 (App Router)**, **React 19**, **TypeScript**, **Framer Motion**, **lucide-react**, **react-icons** and hand-written CSS (no UI framework, no external images or CDNs). Every poster, device mockup and illustration is original SVG/CSS artwork drawn in code, with the white layered Veda emblem as the single local PNG icon.
 
 ## Pages
 
@@ -160,7 +160,7 @@ src/
   lib/                      events, og-image, github-release, use-safe-reduced-motion,
                             webapp-store
 public/
-  icon-192.png, icon-512.png            App icons used by the web manifest and brand mark
+  icon-192.png, icon-512.png            Transparent white Veda emblem used by the web manifest, brand mark and social card
   icon-maskable-512.png                 Maskable PWA icon with safe-zone padding & dark tile
 ```
 

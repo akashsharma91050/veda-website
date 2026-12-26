@@ -11,7 +11,7 @@ type VedaMarkProps = {
 };
 
 /**
- * The Veda identity: the coral light-ribbon emblem followed by the wordmark.
+ * The Veda identity: the white layered emblem followed by the wordmark.
  * The emblem is the same artwork used for the app icon, favicons and social card.
  */
 export function VedaMark({
