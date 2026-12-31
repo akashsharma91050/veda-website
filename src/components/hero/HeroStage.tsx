@@ -165,8 +165,8 @@ export function HeroStage() {
   };
 
   const stageStyle = {
-    "--stage-accent": title?.accent ?? "#ff7a5c",
-    "--stage-accent-2": title?.accent2 ?? "#3cc7d8",
+    "--stage-accent": title?.accent ?? "#ff8a80",
+    "--stage-accent-2": title?.accent2 ?? "#7cc6ff",
   } as CSSProperties;
 
   if (!title) return null;

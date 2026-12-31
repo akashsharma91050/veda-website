@@ -32,25 +32,25 @@ export const allocation = [
     label: "Development & playback testing",
     percent: 35,
     detail: "Playback fixes, quality checks and the people who write the code.",
-    color: "#ff7a5c",
+    color: "#ff8a80",
   },
   {
     label: "Devices & infrastructure",
     percent: 30,
     detail: "Test devices, build pipelines, domains and hosting for this site.",
-    color: "#ffbf69",
+    color: "#ffd166",
   },
   {
     label: "Design & accessibility",
     percent: 20,
     detail: "Interface polish, captions, keyboard navigation and contrast.",
-    color: "#45c8d8",
+    color: "#7cc6ff",
   },
   {
     label: "Community & documentation",
     percent: 15,
     detail: "The Veda Guide, translations and moderation tools.",
-    color: "#9a8cff",
+    color: "#b3a6ff",
   },
 ] as const;
 

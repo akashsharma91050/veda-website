@@ -14,7 +14,7 @@
 .show-modal-backdrop {
   position: absolute;
   inset: 0;
-  background: rgba(3, 4, 6, 0.8);
+  background: rgba(10,11,13, 0.8);
   -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
 }
@@ -30,8 +30,8 @@
   border: 1px solid var(--border-strong);
   border-radius: 28px;
   background:
-    radial-gradient(80% 55% at 100% 0%, rgba(255, 122, 92, 0.1), transparent 60%),
-    #101114;
+    radial-gradient(80% 55% at 100% 0%, rgba(255,138,128, 0.1), transparent 60%),
+    #1c1d20;
   box-shadow: 0 50px 120px -30px rgba(0, 0, 0, 0.95);
 }
 
@@ -46,7 +46,7 @@
   height: 38px;
   border: 1px solid var(--border-strong);
   border-radius: 999px;
-  background: rgba(12, 13, 16, 0.74);
+  background: rgba(28,29,32, 0.74);
   color: var(--text);
   -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
@@ -62,7 +62,7 @@
   position: relative;
   min-height: 100%;
   overflow: hidden;
-  background: #0b0c0f;
+  background: #1a1b1e;
 }
 
 .show-modal-art .poster-cover {
@@ -81,7 +81,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, transparent 52%, rgba(16, 17, 20, 0.6) 100%);
+  background: linear-gradient(180deg, transparent 52%, rgba(32,33,36, 0.6) 100%);
   pointer-events: none;
 }
 
@@ -134,8 +134,8 @@
 }
 
 .show-modal-meta > .show-modal-rating {
-  border-color: rgba(255, 191, 105, 0.26);
-  background: rgba(255, 191, 105, 0.08);
+  border-color: rgba(255,209,102, 0.26);
+  background: rgba(255,209,102, 0.08);
   color: #ffd9a0;
 }
 

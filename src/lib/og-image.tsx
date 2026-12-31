@@ -27,8 +27,8 @@ export function createVedaOgImage() {
           height: "100%",
           display: "flex",
           position: "relative",
-          background: "#08090b",
-          color: "#f6f1ea",
+          background: "#17181a",
+          color: "#f4f4f4",
           fontFamily: "sans-serif",
           overflow: "hidden",
         }}
@@ -43,7 +43,7 @@ export function createVedaOgImage() {
             height: 680,
             display: "flex",
             background:
-              "radial-gradient(circle, rgba(255,122,92,0.36) 0%, rgba(255,122,92,0) 68%)",
+              "radial-gradient(circle, rgba(255,138,128,0.36) 0%, rgba(255,138,128,0) 68%)",
           }}
         />
         {/* Cool cyan whisper, bottom left */}
@@ -56,7 +56,7 @@ export function createVedaOgImage() {
             height: 700,
             display: "flex",
             background:
-              "radial-gradient(circle, rgba(60,199,216,0.16) 0%, rgba(60,199,216,0) 68%)",
+              "radial-gradient(circle, rgba(108,200,255,0.16) 0%, rgba(108,200,255,0) 68%)",
           }}
         />
 
@@ -105,7 +105,7 @@ export function createVedaOgImage() {
                 background: "rgba(255,255,255,0.04)",
                 fontSize: 17,
                 letterSpacing: 1.6,
-                color: "#d7cfc7",
+                color: "#cfd1d4",
               }}
             >
               <div
@@ -113,7 +113,7 @@ export function createVedaOgImage() {
                   width: 9,
                   height: 9,
                   borderRadius: 999,
-                  background: "#ff7a5c",
+                  background: "#ff8a80",
                   display: "flex",
                 }}
               />
@@ -144,7 +144,7 @@ export function createVedaOgImage() {
                   fontSize: 17,
                   fontWeight: 600,
                   letterSpacing: 2.4,
-                  color: "#ff9a7e",
+                  color: "#ff9d95",
                   marginBottom: 18,
                 }}
               >
@@ -161,7 +161,7 @@ export function createVedaOgImage() {
                 }}
               >
                 <span>Every story.</span>
-                <span style={{ color: "#ff8a6c" }}>Every screen.</span>
+                <span style={{ color: "#ff9c93" }}>Every screen.</span>
               </div>
               <div
                 style={{
@@ -169,7 +169,7 @@ export function createVedaOgImage() {
                   marginTop: 24,
                   fontSize: 24,
                   lineHeight: 1.42,
-                  color: "#b3aba3",
+                  color: "#a9acb1",
                   maxWidth: 590,
                 }}
               >
@@ -186,7 +186,7 @@ export function createVedaOgImage() {
                 flexDirection: "column",
                 borderRadius: 24,
                 border: "1px solid rgba(255,255,255,0.13)",
-                background: "#100f12",
+                background: "#191a1d",
                 padding: 14,
               }}
             >
@@ -199,7 +199,7 @@ export function createVedaOgImage() {
                   borderRadius: 16,
                   overflow: "hidden",
                   background:
-                    "linear-gradient(160deg, #082632 0%, #1c3a4f 42%, #ff8c62 78%, #ff5d5f 100%)",
+                    "linear-gradient(160deg, #082632 0%, #1c3a4f 42%, #ff9a90 78%, #ff7065 100%)",
                 }}
               >
                 <div
@@ -211,7 +211,7 @@ export function createVedaOgImage() {
                     height: 100,
                     borderRadius: 999,
                     display: "flex",
-                    background: "linear-gradient(180deg, #ffd58f 0%, #ff7e61 100%)",
+                    background: "linear-gradient(180deg, #ffd58f 0%, #ff8e85 100%)",
                   }}
                 />
                 <div
@@ -233,7 +233,7 @@ export function createVedaOgImage() {
                     display: "flex",
                     padding: "6px 11px",
                     borderRadius: 999,
-                    background: "rgba(5,8,12,0.55)",
+                    background: "rgba(19,20,24,0.55)",
                     fontSize: 13,
                     letterSpacing: 1.2,
                     color: "#ffe3d7",
@@ -249,9 +249,9 @@ export function createVedaOgImage() {
                     display: "flex",
                     padding: "6px 11px",
                     borderRadius: 8,
-                    background: "rgba(5,8,12,0.55)",
+                    background: "rgba(19,20,24,0.55)",
                     fontSize: 13,
-                    color: "#f6f1ea",
+                    color: "#f4f4f4",
                   }}
                 >
                   4K HDR
@@ -288,11 +288,11 @@ export function createVedaOgImage() {
                     display: "flex",
                     alignItems: "center",
                     justifyContent: "center",
-                    background: "#ff7a5c",
+                    background: "#ff8a80",
                   }}
                 >
                   <svg width="15" height="15" viewBox="0 0 24 24" style={{ marginLeft: 2 }}>
-                    <path d="M7.6 4.9c0-.9 1-1.45 1.75-.98l11 7.1c.7.45.7 1.5 0 1.96l-11 7.1c-.75.47-1.75-.08-1.75-.98V4.9Z" fill="#1b0c08" />
+                    <path d="M7.6 4.9c0-.9 1-1.45 1.75-.98l11 7.1c.7.45.7 1.5 0 1.96l-11 7.1c-.75.47-1.75-.08-1.75-.98V4.9Z" fill="#241a18" />
                   </svg>
                 </div>
                 <div
@@ -309,12 +309,12 @@ export function createVedaOgImage() {
                       width: "42%",
                       height: 5,
                       borderRadius: 999,
-                      background: "#ff7a5c",
+                      background: "#ff8a80",
                       display: "flex",
                     }}
                   />
                 </div>
-                <div style={{ display: "flex", fontSize: 14, color: "#8d857e" }}>
+                <div style={{ display: "flex", fontSize: 14, color: "#8a8d93" }}>
                   54:12
                 </div>
               </div>
@@ -340,15 +340,15 @@ export function createVedaOgImage() {
                       width: 7,
                       height: 7,
                       borderRadius: 999,
-                      background: "#ff7a5c",
+                      background: "#ff8a80",
                       display: "flex",
                     }}
                   />
-                  <span style={{ fontSize: 19, color: "#d7cfc7" }}>{chip}</span>
+                  <span style={{ fontSize: 19, color: "#cfd1d4" }}>{chip}</span>
                 </div>
               ))}
             </div>
-            <div style={{ display: "flex", fontSize: 18, color: "#817a74" }}>
+            <div style={{ display: "flex", fontSize: 18, color: "#7f8288" }}>
               Free to use · Private by design
             </div>
           </div>

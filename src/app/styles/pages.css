@@ -18,8 +18,8 @@
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(58% 85% at 88% 0%, rgba(255, 122, 92, 0.17), transparent 64%),
-    radial-gradient(42% 60% at 0% 100%, rgba(60, 199, 216, 0.08), transparent 70%);
+    radial-gradient(58% 85% at 88% 0%, rgba(255,138,128, 0.17), transparent 64%),
+    radial-gradient(42% 60% at 0% 100%, rgba(108,200,255, 0.08), transparent 70%);
   pointer-events: none;
 }
 
@@ -78,7 +78,7 @@
   padding: clamp(20px, 2.4vw, 26px);
   border-radius: 22px;
   background:
-    radial-gradient(110% 100% at 100% 0%, rgba(255, 122, 92, 0.14), transparent 58%),
+    radial-gradient(110% 100% at 100% 0%, rgba(255,138,128, 0.14), transparent 58%),
     linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.008)),
     var(--surface);
 }
@@ -222,7 +222,7 @@
   padding: 16px;
   border: 1px solid var(--border);
   border-radius: 16px;
-  background: rgba(255, 122, 92, 0.06);
+  background: rgba(255,138,128, 0.06);
 }
 
 .legal-side-card {
@@ -235,7 +235,7 @@
   width: 34px;
   height: 34px;
   border-radius: 10px;
-  background: rgba(255, 122, 92, 0.16);
+  background: rgba(255,138,128, 0.16);
   color: var(--coral-strong);
 }
 
@@ -286,9 +286,9 @@
   place-items: center;
   width: 42px;
   height: 42px;
-  border: 1px solid rgba(255, 122, 92, 0.28);
+  border: 1px solid rgba(255,138,128, 0.28);
   border-radius: 14px;
-  background: linear-gradient(150deg, rgba(255, 122, 92, 0.24), rgba(255, 122, 92, 0.05));
+  background: linear-gradient(150deg, rgba(255,138,128, 0.24), rgba(255,138,128, 0.05));
   font-family: var(--font-display);
   font-size: 13px;
   font-weight: 700;
@@ -362,7 +362,7 @@
   padding: 16px 17px;
   border: 1px solid var(--border);
   border-radius: 16px;
-  background: rgba(8, 9, 11, 0.42);
+  background: rgba(23,24,26, 0.42);
 }
 
 .doc-option-head {
@@ -411,9 +411,9 @@
   gap: 11px;
   margin-top: 20px;
   padding: 13px 15px;
-  border: 1px solid rgba(255, 122, 92, 0.22);
+  border: 1px solid rgba(255,138,128, 0.22);
   border-radius: 14px;
-  background: rgba(255, 122, 92, 0.065);
+  background: rgba(255,138,128, 0.065);
 }
 
 .doc-tip-icon {
@@ -422,7 +422,7 @@
   width: 28px;
   height: 28px;
   border-radius: 9px;
-  background: rgba(255, 122, 92, 0.16);
+  background: rgba(255,138,128, 0.16);
   color: var(--coral-strong);
   flex-shrink: 0;
 }
@@ -453,7 +453,7 @@
   padding: 16px 18px;
   border: 1px solid var(--border);
   border-radius: 16px;
-  background: rgba(8, 9, 11, 0.42);
+  background: rgba(23,24,26, 0.42);
 }
 
 .trouble-num {
@@ -488,7 +488,7 @@
   overflow: hidden;
   border-radius: 24px;
   background:
-    radial-gradient(80% 130% at 0% 0%, rgba(255, 122, 92, 0.16), transparent 60%),
+    radial-gradient(80% 130% at 0% 0%, rgba(255,138,128, 0.16), transparent 60%),
     linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.008)),
     var(--surface);
 }
@@ -542,9 +542,9 @@
   align-items: center;
   gap: 7px;
   padding: 6px 12px;
-  border: 1px solid rgba(98, 224, 162, 0.24);
+  border: 1px solid rgba(98,217,160, 0.24);
   border-radius: 999px;
-  background: rgba(98, 224, 162, 0.08);
+  background: rgba(98,217,160, 0.08);
   color: var(--green);
 }
 
@@ -601,7 +601,7 @@
   padding: 18px 20px;
   border: 1px solid var(--border);
   border-radius: 16px;
-  background: rgba(255, 122, 92, 0.055);
+  background: rgba(255,138,128, 0.055);
 }
 
 .legal-foot p {
@@ -637,7 +637,7 @@
   font-weight: 800;
   line-height: 0.85;
   letter-spacing: -0.07em;
-  background: linear-gradient(160deg, rgba(255, 255, 255, 0.94) 10%, rgba(255, 122, 92, 0.7) 62%, rgba(255, 90, 107, 0.3) 100%);
+  background: linear-gradient(160deg, rgba(255, 255, 255, 0.94) 10%, rgba(255,138,128, 0.7) 62%, rgba(255,111,99, 0.3) 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;

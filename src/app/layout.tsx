@@ -86,7 +86,7 @@ export const viewport: Viewport = {
   initialScale: 1,
   viewportFit: "cover",
   colorScheme: "dark",
-  themeColor: "#08090b",
+  themeColor: "#17181a",
 };
 
 const structuredData = {
