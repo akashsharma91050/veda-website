@@ -134,7 +134,7 @@ export default function ChangelogPage() {
           </div>
 
           <div className="changelog-channel-grid">
-            <article className="card changelog-channel-card">
+            <article className="card changelog-channel-card" data-channel="stable">
               <h3>
                 <span className="changelog-channel" data-channel="stable">
                   Stable
@@ -152,7 +152,7 @@ export default function ChangelogPage() {
               </Link>
             </article>
 
-            <article className="card changelog-channel-card">
+            <article className="card changelog-channel-card" data-channel="beta">
               <h3>
                 <span className="changelog-channel" data-channel="beta">
                   Beta

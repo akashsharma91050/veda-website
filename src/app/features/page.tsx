@@ -227,7 +227,7 @@ export default function FeaturesPage() {
               const Icon = featureIcons[detail.id];
               return (
                 <Reveal key={detail.id} delay={(index % 3) * 0.05} y={20}>
-                  <article className="card pillar-card">
+                  <article className="card pillar-card" data-feature={detail.id}>
                     <div className="pillar-card-top">
                       <span className="feature-icon" aria-hidden="true">
                         <Icon size={23} strokeWidth={1.8} />

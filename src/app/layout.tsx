@@ -8,6 +8,7 @@ import "./styles/content.css";
 import "./styles/pages.css";
 import "./styles/hub.css";
 import "./styles/webapp.css";
+import "./styles/color-pass.css";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { ToastProvider } from "@/components/layout/Toast";

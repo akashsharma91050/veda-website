@@ -164,7 +164,7 @@ export default function GuidePage() {
               const chapters = chaptersIn(category.id);
               return (
                 <Reveal key={category.id} delay={(index % 3) * 0.05} y={18}>
-                  <article className="card guide-category-card">
+                  <article className="card guide-category-card" data-category={category.id}>
                     <div className="guide-category-head">
                       <span className="guide-cat-icon" aria-hidden="true">
                         <Icon size={19} strokeWidth={1.9} />

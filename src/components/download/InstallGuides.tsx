@@ -42,6 +42,7 @@ export function InstallGuides() {
               aria-controls="install-panel"
               tabIndex={selected ? 0 : -1}
               className="install-tab"
+              data-guide={guide.id}
               data-active={selected}
               onClick={() => setActiveId(guide.id)}
             >
@@ -54,6 +55,7 @@ export function InstallGuides() {
 
       <article
         className="card install-panel"
+        data-guide={active.id}
         id="install-panel"
         role="tabpanel"
         aria-labelledby={`install-tab-${active.id}`}

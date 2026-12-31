@@ -172,7 +172,7 @@ export default function CommunityPage() {
               const Icon = contributeIcons[way.icon];
               return (
                 <Reveal key={way.id} delay={(index % 3) * 0.05} y={18}>
-                  <article className="card contribute-card">
+                  <article className="card contribute-card" data-way={way.id}>
                     <span className="contribute-icon" aria-hidden="true">
                       <Icon size={19} strokeWidth={1.9} />
                     </span>

@@ -63,7 +63,7 @@ export default async function FeatureDetailPage({ params }: FeaturePageProps) {
   const isCast = feature.id === "cast";
 
   return (
-    <div className="page-shell feature-detail-page">
+    <div className="page-shell feature-detail-page" data-feature={feature.id}>
       <PageHero
         eyebrow={`${feature.index} · ${feature.kicker}`}
         title={
@@ -277,6 +277,7 @@ export default async function FeatureDetailPage({ params }: FeaturePageProps) {
                 key={related.id}
                 href={`/features/${related.id}`}
                 className="card related-feature"
+                data-feature={related.id}
               >
                 <span className="related-feature-icon" aria-hidden="true">
                   {related.index}

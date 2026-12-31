@@ -76,7 +76,7 @@ export default async function GuideChapterPage({ params }: GuideChapterPageProps
     .filter((item): item is GuideChapter => Boolean(item));
 
   return (
-    <div className="page-shell guide-chapter-page">
+    <div className="page-shell guide-chapter-page" data-category={chapter.category}>
       <div className="container guide-chapter-main">
         <div className="guide-layout">
           <aside className="guide-side" aria-label="Chapter contents">

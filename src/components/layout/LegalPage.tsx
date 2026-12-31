@@ -19,7 +19,10 @@ type LegalPageProps = {
  */
 export function LegalPage({ document, other }: LegalPageProps) {
   return (
-    <div className="page-shell legal-page">
+    <div
+      className="page-shell legal-page"
+      data-doc={document.eyebrow.toLowerCase().includes("privacy") ? "privacy" : "terms"}
+    >
       <section className="page-hero legal-hero">
         <div className="page-hero-bg" aria-hidden="true" />
         <div className="container">

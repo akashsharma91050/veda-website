@@ -13,7 +13,7 @@ import { siteConfig } from "@/config/site";
 type ExploreCard = {
   href: string;
   icon: LucideIcon;
-  accent: "coral" | "cyan" | "amber" | "violet";
+  accent: "cyan" | "blue" | "amber" | "magenta";
   kicker: string;
   title: string;
   text: string;
@@ -24,7 +24,7 @@ const pages: ExploreCard[] = [
   {
     href: "/web-app",
     icon: Globe,
-    accent: "coral",
+    accent: "cyan",
     kicker: "Nothing to install",
     title: "Veda Web App",
     text: "Browse, build your list, download and press play in your browser — right here on this site, free.",
@@ -33,7 +33,7 @@ const pages: ExploreCard[] = [
   {
     href: "/cast",
     icon: Cast,
-    accent: "cyan",
+    accent: "blue",
     kicker: "Palm to living room",
     title: "Cast to your TV",
     text: "Google Cast, DLNA and the Veda Cast receiver for TV browsers — controls stay in your hand.",
@@ -51,7 +51,7 @@ const pages: ExploreCard[] = [
   {
     href: "/community",
     icon: Users,
-    accent: "violet",
+    accent: "magenta",
     kicker: "Built in the open",
     title: "Community",
     text: "Contributors, beta testers and plugin authors — plus simple ways to help Veda grow.",

@@ -26,6 +26,7 @@ export function ChangelogFeed({ releases }: { releases: Release[] }) {
               key={option}
               type="button"
               className="filter-chip"
+              data-channel={option}
               data-active={channel === option}
               aria-pressed={channel === option}
               onClick={() => setChannel(option)}
@@ -52,6 +53,7 @@ export function ChangelogFeed({ releases }: { releases: Release[] }) {
             key={release.version}
             id={`v${release.version.replace(/\./g, "-")}`}
             className="card changelog-release"
+            data-channel={release.channel}
           >
             <header className="changelog-release-head">
               <div className="changelog-version">

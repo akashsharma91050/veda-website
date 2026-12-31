@@ -95,6 +95,7 @@ export function GuideExplorer() {
                 key={item.id}
                 type="button"
                 className="filter-chip"
+                data-category={item.id}
                 data-active={category === item.id}
                 aria-pressed={category === item.id}
                 onClick={() => setCategory(item.id)}
@@ -126,6 +127,7 @@ export function GuideExplorer() {
                 key={chapter.slug}
                 href={`/guide/${chapter.slug}`}
                 className="card guide-card"
+                data-category={chapter.category}
               >
                 <div className="guide-card-top">
                   <span className="guide-card-num" aria-hidden="true">

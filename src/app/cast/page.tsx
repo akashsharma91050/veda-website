@@ -167,7 +167,7 @@ export default function CastPage() {
               const Icon = compatIcons[group.icon];
               return (
                 <Reveal key={group.group} delay={index * 0.06} y={18}>
-                  <article className="card cast-compat-card">
+                  <article className="card cast-compat-card" data-compat={group.icon}>
                     <div className="cast-compat-head">
                       <span className="cast-compat-icon" aria-hidden="true">
                         <Icon size={21} strokeWidth={1.8} />
